@@ -1,1 +1,2 @@
-wiki howto using hello_world project!
+==== Hello World: ==== \
+== Just like any other wiki, the github wiki supports MediaWiki syntax demonstrated on this page ==

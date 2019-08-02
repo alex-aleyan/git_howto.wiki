@@ -89,7 +89,8 @@
 ### Bold header 3
 ---
 ### Graphic Editing:
-    ```![GitHub Logo](https://techcrunch.com/wp-content/uploads/2010/07/github-logo.png?w=1390&crop=1)```
+
+    ![GitHub Logo](https://techcrunch.com/wp-content/uploads/2010/07/github-logo.png?w=1390&crop=1)
 
 ![GitHub Logo](https://techcrunch.com/wp-content/uploads/2010/07/github-logo.png?w=1390&crop=1)
 ---

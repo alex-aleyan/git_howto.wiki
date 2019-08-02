@@ -8,7 +8,7 @@ Useful Links: \
 [Fenced Code Blocks Inside Lists](https://gist.github.com/clintel/1155906/71b2ab2e4444cb826b45f9988d067d1dd1edcc2c)
 
 ---
-### Reset Locked Account:
+### Text Syntax:
 
     ```
     1. First __Enumerated__ \*Bullet\*

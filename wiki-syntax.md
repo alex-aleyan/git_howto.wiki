@@ -1,7 +1,7 @@
 ### WIKI HOWTO:
 ---
+### Useful Links:
 
-Useful Links: \
 [Markdown Cheatsheet](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf) \
 [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) \
 [Mastering Markdown](https://guides.github.com/features/mastering-markdown/) \
@@ -88,7 +88,7 @@ Useful Links: \
 ## Bold header 2
 ### Bold header 3
 ---
-### Image:
+### Graphic Editing:
     ```![GitHub Logo](https://techcrunch.com/wp-content/uploads/2010/07/github-logo.png?w=1390&crop=1)```
 
 ![GitHub Logo](https://techcrunch.com/wp-content/uploads/2010/07/github-logo.png?w=1390&crop=1)

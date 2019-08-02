@@ -1,11 +1,11 @@
-# Wiki Syntax:
+### WIKI HOWTO:
 ---
+
 Useful Links: \
 [Markdown Cheatsheet](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf) \
 [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) \
 [Mastering Markdown](https://guides.github.com/features/mastering-markdown/) \
 [Fenced Code Blocks Inside Lists](https://gist.github.com/clintel/1155906/71b2ab2e4444cb826b45f9988d067d1dd1edcc2c)
-
 
 ---
 ### Reset Locked Account:

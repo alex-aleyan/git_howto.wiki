@@ -1,7 +1,7 @@
 # Hello World:
 ---
 ### Reset Locked Account: 
-1. First Enumerated Bullet
+1. First __Enumerated__ \*Bullet\*
 
     ```single line of code```
  
@@ -38,3 +38,6 @@
 # Bold header 1:
 ## Bold header 2
 ### Bold header 3
+---
+![GitHub Logo](https://techcrunch.com/wp-content/uploads/2010/07/github-logo.png?w=1390&crop=1)
+---

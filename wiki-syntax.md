@@ -10,7 +10,6 @@
 ---
 ### Text Syntax:
 
-    ```
     1. First __Enumerated__ \*Bullet\*
     
         ```single line of code```
@@ -37,7 +36,7 @@
           line1
           line2
           ```
-            * Bullet
+            * Bullet and ~~Strike~~
     
               ```
               line1
@@ -48,7 +47,6 @@
     # Bold header 1:
     ## Bold header 2
     ### Bold header 3
-    ```
  
 1. First __Enumerated__ \*Bullet\*
 
@@ -76,7 +74,7 @@
       line1
       line2
       ```
-        * Bullet
+        * Bullet and ~~Strike~~
 
           ```
           line1

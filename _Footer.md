@@ -9,8 +9,14 @@
 ```git branch``` \
 ```git checkout master```
 
-```git clone https://github.com/alex-aleyan/<REPO_NAME_HERE>.git``` \
+```git clone https://github.com/alex-aleyan/<REPO_NAME_HERE>.git```
+
+```git branch``` \
+```git checkout <name of branch>```
+
 ```git add -A ``` \
+```git rm --cached <filename|wildcard>
+
 ```git commit -m 'initial commit'``` \
 ```git push --set-upstream https://github.com/alex-aleyan/<REPO_NAME_HERE>.git``` \
 ```git pull https://github.com/alex-aleyan/REPO_NAME_HERE>.git```

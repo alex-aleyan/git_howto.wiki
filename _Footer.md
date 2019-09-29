@@ -14,6 +14,7 @@
 ```git branch``` \
 ```git checkout <name of branch>```
 
+```git ls-files ``` \
 ```git add -A ``` \
 ```git rm --cached <filename|wildcard>```
 

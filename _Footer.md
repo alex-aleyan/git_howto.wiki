@@ -19,5 +19,8 @@
 ```git rm --cached <filename|wildcard>```
 
 ```git commit -m 'initial commit'``` \
+```git reset --soft HEAD~1 #preserves changes``` \
+```git reset --hard HEAD~1 #discards changes```
+
 ```git push --set-upstream https://github.com/alex-aleyan/<REPO_NAME_HERE>.git``` \
 ```git pull https://github.com/alex-aleyan/REPO_NAME_HERE>.git```

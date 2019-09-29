@@ -15,7 +15,7 @@
 ```git checkout <name of branch>```
 
 ```git add -A ``` \
-```git rm --cached <filename|wildcard>
+```git rm --cached <filename|wildcard>```
 
 ```git commit -m 'initial commit'``` \
 ```git push --set-upstream https://github.com/alex-aleyan/<REPO_NAME_HERE>.git``` \

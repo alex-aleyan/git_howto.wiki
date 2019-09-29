@@ -3,6 +3,8 @@
 **Quick Reference:** \
 ```git status``` \
 ```git log``` \
+```git log --stat``` \
+```git log --pretty=oneline``` \
 ```git clone https://github.com/alex-aleyan/<REPO_NAME_HERE>.git``` \
 ```git add -A ``` \
 ```git commit -m 'initial commit'``` \

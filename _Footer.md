@@ -4,7 +4,11 @@
 ```git status``` \
 ```git log``` \
 ```git log --stat``` \
-```git log --pretty=oneline``` \
+```git log --pretty=oneline```
+
+```git branch``` \
+```git checkout master```
+
 ```git clone https://github.com/alex-aleyan/<REPO_NAME_HERE>.git``` \
 ```git add -A ``` \
 ```git commit -m 'initial commit'``` \

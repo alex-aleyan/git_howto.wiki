@@ -15,9 +15,9 @@ https://education.github.com/git-cheat-sheet-education.pdf
 ```git rm -r --cached <filename|wildcard>```
 
 https://stackoverflow.com/questions/15772134/can-i-delete-a-git-commit-but-keep-the-changes \
-```git commit -m 'initial commit'``` \ 
+```git commit -m 'initial commit'``` \
 ```git reset --soft HEAD~1 #preserves changes``` \
-```git reset --hard HEAD~1 #discards changes```
+```git reset --hard HEAD~1 #discards changes``` \
 ```git branch``` \
 ```git checkout master``` \
 ```git checkout <test commit hash>``` https://code.likeagirl.io/how-to-undo-the-last-commit-393e7db2840b \

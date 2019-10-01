@@ -17,6 +17,7 @@
 ```git ls-files ``` \
 ```git add -A ``` \
 ```git rm --cached <filename|wildcard>```
+```git rm -r --cached <filename|wildcard>```
 
 ```git commit -m 'initial commit'``` \
 ```git reset --soft HEAD~1 #preserves changes``` \

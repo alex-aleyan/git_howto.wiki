@@ -1,4 +1,5 @@
-**Expand Pages on the right ->**
+**Expand Pages on the right ->** \
+https://education.github.com/git-cheat-sheet-education.pdf
 
 **Quick Reference:** \
 ```git status``` \

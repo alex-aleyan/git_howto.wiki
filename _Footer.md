@@ -6,15 +6,12 @@
 ```git log --stat``` \
 ```git log --pretty=oneline```
 
+```git clone https://github.com/alex-aleyan/<REPO_NAME_HERE>.git```
+
 ```git branch``` \
 ```git checkout master``` \
 ```git checkout <test commit hash>``` https://code.likeagirl.io/how-to-undo-the-last-commit-393e7db2840b \
 ```git revert <unwanted commit hash>``` https://code.likeagirl.io/how-to-undo-the-last-commit-393e7db2840b\
-
-```git clone https://github.com/alex-aleyan/<REPO_NAME_HERE>.git```
-
-```git branch``` \
-```git checkout <name of branch>```
 
 ```git ls-files ``` \
 ```git add -A ``` \

@@ -8,8 +8,8 @@
 
 ```git branch``` \
 ```git checkout master``` \
-```git checkout <test commit hash>``` \
-```git revert <unwanted commit hash>```
+```git checkout <test commit hash>``` https://code.likeagirl.io/how-to-undo-the-last-commit-393e7db2840b \
+```git revert <unwanted commit hash>``` https://code.likeagirl.io/how-to-undo-the-last-commit-393e7db2840b\
 
 ```git clone https://github.com/alex-aleyan/<REPO_NAME_HERE>.git```
 

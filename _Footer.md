@@ -7,7 +7,9 @@
 ```git log --pretty=oneline```
 
 ```git branch``` \
-```git checkout master```
+```git checkout master``` \
+```git checkout <test commit hash>``` \
+```git revert <unwanted commit hash>```
 
 ```git clone https://github.com/alex-aleyan/<REPO_NAME_HERE>.git```
 

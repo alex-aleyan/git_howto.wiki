@@ -14,7 +14,7 @@ https://education.github.com/git-cheat-sheet-education.pdf
 ```git rm --cached <filename|wildcard>``` \
 ```git rm -r --cached <filename|wildcard>``` \
 ```git clean -n``` Test which missing files will be cleaned from being tracked\
-```git clean -f``` actually clean the missing file from being tracked
+```git clean -f``` actually clean the missing file from being tracked \
 ```git clean -fd``` remove untracked files BE CAREFUL WITH THIS!
 
 https://stackoverflow.com/questions/15772134/can-i-delete-a-git-commit-but-keep-the-changes \

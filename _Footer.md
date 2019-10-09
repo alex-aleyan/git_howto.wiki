@@ -19,12 +19,13 @@ https://education.github.com/git-cheat-sheet-education.pdf
 
 ```vimdiff fileXchange.lua <( git show master~1:./fileXchange.lua )``` \
 ```git show master~1:./fileXchange.lua``` \
-```git difftool master master~2 -- fileXchange.lua```
-```git diff```
-```git diff --staged```
-```git diff HEAD```
-```git diff --cached```
-
+```git difftool master master~2 -- fileXchange.lua``` \
+```git diff``` unstaged changes (not yet staged by ```git add <file>```) \
+```git diff --staged``` staged changes (staged by ```git add <file>```) \
+```git diff --cached``` same as ```--staged``` ? \
+```git diff HEAD``` staged  and unstaged changes \
+``git diff --stat``` gives summary \
+``git diff --check``` checks for conflics and white space corrections
 
 https://stackoverflow.com/questions/15772134/can-i-delete-a-git-commit-but-keep-the-changes \
 ```git commit -m 'initial commit'``` \

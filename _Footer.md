@@ -17,6 +17,15 @@ https://education.github.com/git-cheat-sheet-education.pdf
 ```git clean -f``` actually clean the missing file from being tracked \
 ```git clean -fd``` remove untracked files BE CAREFUL WITH THIS!
 
+```vimdiff fileXchange.lua <( git show master~1:./fileXchange.lua )``` \
+```git show master~1:./fileXchange.lua``` \
+```git difftool master master~2 -- fileXchange.lua```
+```git diff```
+```git diff --staged```
+```git diff HEAD```
+```git diff --cached```
+
+
 https://stackoverflow.com/questions/15772134/can-i-delete-a-git-commit-but-keep-the-changes \
 ```git commit -m 'initial commit'``` \
 ```git reset --soft HEAD~1 #preserves changes``` \

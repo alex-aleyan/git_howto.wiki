@@ -38,3 +38,8 @@ https://stackoverflow.com/questions/15772134/can-i-delete-a-git-commit-but-keep-
 
 ```git push --set-upstream https://github.com/alex-aleyan/<REPO_NAME_HERE>.git``` \
 ```git pull https://github.com/alex-aleyan/REPO_NAME_HERE>.git```
+
+To remove last N number of commits and push the updates upstream to the github:
+```git reset –hard HEAD~```
+```git reset –hard HEAD~3```
+```git push <link to the github repo> +master```

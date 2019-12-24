@@ -44,3 +44,10 @@ To remove last N number of commits and push the updates upstream to the github: 
 ```git reset –hard HEAD~``` \
 ```git reset –hard HEAD~3``` \
 ```git push <link to the github repo> +master```
+
+Git hub LFS: \
+```git lfs install``` \
+```git lfs track "*.pdf"``` \
+```cat '*.pdf filter=lfs diff=lfs merge=lfs -text' >> .gitattributes``` \
+```git add .gitattributes``` \
+```git lfs ls-files```

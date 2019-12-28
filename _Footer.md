@@ -6,7 +6,9 @@ https://education.github.com/git-cheat-sheet-education.pdf
 ```git log``` \
 ```git log --stat``` \
 ```git log --pretty=oneline``` \
-```git log --pretty=oneline --abbrev-commit```
+```git log --pretty=oneline --abbrev-commit``` \
+```git diff-tree --no-commit-id --name-only -r b7ec990``` \
+```git diff-tree --no-commit-id --name-only -r HEAD```
 
 ```git clone https://github.com/alex-aleyan/<REPO_NAME_HERE>.git```
 

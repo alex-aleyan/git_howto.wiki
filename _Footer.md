@@ -54,5 +54,5 @@ Git hub LFS: \
 ```git add .gitattributes``` \
 ```git lfs ls-files```
 
-Peer's certificate issue work around: \
+Peer's certificate issue work around (https://gist.github.com/evantoli/f8c23a37eb3558ab8765): \
 ```git -c http.sslVerify=false clone https://github/alex-aleyan/<REPO>.git```

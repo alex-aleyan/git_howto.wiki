@@ -53,3 +53,6 @@ Git hub LFS: \
 ```cat '*.pdf filter=lfs diff=lfs merge=lfs -text' >> .gitattributes``` \
 ```git add .gitattributes``` \
 ```git lfs ls-files```
+
+Peer's certificate issue work around: \
+```git -c http.sslVerify=false clone https://github/alex-aleyan/<REPO>.git```

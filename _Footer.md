@@ -55,4 +55,4 @@ Git hub LFS: \
 ```git lfs ls-files```
 
 Peer's certificate issue work around (https://gist.github.com/evantoli/f8c23a37eb3558ab8765): \
-```git -c http.sslVerify=false clone https://github/alex-aleyan/<REPO>.git```
+```git -c http.sslVerify=false clone https://github.com/alex-aleyan/<REPO>.git```

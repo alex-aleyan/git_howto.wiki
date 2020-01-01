@@ -54,5 +54,15 @@ Git hub LFS: \
 ```git add .gitattributes``` \
 ```git lfs ls-files```
 
-Peer's certificate issue work around (https://gist.github.com/evantoli/f8c23a37eb3558ab8765): \
-```git -c http.sslVerify=false clone https://github.com/alex-aleyan/<REPO>.git```
+Peer's certificate issue work around: \
+1. Useful links:
+    1. [setting up proxy](https://gist.github.com/evantoli/f8c23a37eb3558ab8765)
+    1. [403 error](https://www.a2hosting.com/kb/developer-corner/version-control-systems1/403-forbidden-error-message-when-you-try-to-push-to-a-github-repository)
+    1. Useful git commands:
+
+    ```
+    git config  http.proxy http://<your proxy here>:80
+    git config http2.proxy http://<your proxy here>:80
+    git config http.sslverify false
+    git config https.sslverify false
+    git -c http.sslVerify=false clone https://github.com/alex-aleyan/<REPO>.git```

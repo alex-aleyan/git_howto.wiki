@@ -58,7 +58,7 @@ Peer's certificate issue work around: \
 1. Useful links:
     1. [setting up proxy](https://gist.github.com/evantoli/f8c23a37eb3558ab8765)
     1. [403 error (use \<username\>github.com/\<username\>/\<reponame\>.git)](https://www.a2hosting.com/kb/developer-corner/version-control-systems1/403-forbidden-error-message-when-you-try-to-push-to-a-github-repository)
-1. Useful git commands:
+1. Useful git configuration commands:
 
     ```
     git config --global  http.proxy http://<your proxy here>:80

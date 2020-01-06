@@ -61,9 +61,11 @@ Peer's certificate issue work around: \
 1. Useful git commands:
 
     ```
-    git config  http.proxy http://<your proxy here>:80
-    git config http2.proxy http://<your proxy here>:80
-    git config http.sslverify false
-    git config https.sslverify false
+    git config --global  http.proxy http://<your proxy here>:80
+    git config --global https.proxy http://<your proxy here>:80
+    git config --global http.postBuffer 1073741824
+    git config --global https.postBuffer 1073741824
+    git config --global http.sslverify false
+    git config --global https.sslverify false
     git -c http.sslVerify=false clone https://github.com/alex-aleyan/<REPO>.git
     ```

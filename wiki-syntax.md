@@ -1,4 +1,4 @@
-    ### WIKI HOWTO:
+### WIKI HOWTO:
 
 ### WIKI HOWTO:
 ---
@@ -54,7 +54,7 @@
 
     ```single line of code```
  
-    - Large Code Block
+    - Large Code Block, ~~strikethru~~, ~~```strikethrucode```~~
 
       ```
       line1

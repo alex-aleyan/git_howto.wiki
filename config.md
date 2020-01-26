@@ -3,10 +3,14 @@
 git config --list
 git config user.email "<YOU_GIT_ACCOUNT_EMAIL_HERE>"
 git config user.name "<YOU_USERNAME_HERE>"
+
 git config --global color.ui auto
+git config --global color.branch auto
+git config --global color.status auto
+
 git config --global  http.proxy http://<your proxy here>:80
 git config --global https.proxy http://<your proxy here>:80
-git config --global http.postBuffer 1073741824
+git config --global  http.postBuffer 1073741824 # 1G = 2^30 = 1073741824 
 git config --global https.postBuffer 1073741824
 git config --global http.sslverify false
 git config --global https.sslverify false

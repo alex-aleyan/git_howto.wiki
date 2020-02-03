@@ -4,7 +4,7 @@
 [[GIT CLI in detail|http://cheat.errtheblog.com/s/git]]
 
 ### Tutorials:
-
+[[GIT javatpoint|https://www.javatpoint.com/git]]\
 [[GIT Handbook|https://guides.github.com/introduction/git-handbook/]] \
 [[GIT Visual Reference|http://marklodato.github.io/visual-git-guide/index-en.html]] \
 [[Resources to Learn GIT|http://try.github.io/]] \

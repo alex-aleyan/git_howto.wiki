@@ -16,6 +16,8 @@
 https://education.github.com/git-cheat-sheet-education.pdf
 
 **Quick Reference:** \
+
+Getting repo information:
 ```git status``` \
 ```git log``` \
 ```git log --stat``` \
@@ -26,6 +28,7 @@ https://education.github.com/git-cheat-sheet-education.pdf
 
 ```git clone https://github.com/alex-aleyan/<REPO_NAME_HERE>.git```
 
+Tracking/Untracking files: \
 ```git ls-files ``` \
 ```git add -A ``` \
 ```git rm --cached <filename|wildcard>``` \
@@ -34,6 +37,7 @@ https://education.github.com/git-cheat-sheet-education.pdf
 ```git clean -f``` actually clean the missing file from being tracked \
 ```git clean -fd``` remove untracked files BE CAREFUL WITH THIS!
 
+To compare versions: \
 ```vimdiff fileXchange.lua <( git show master~1:./fileXchange.lua )``` \
 ```git show master~1:./fileXchange.lua``` \
 ```git difftool master master~2 -- fileXchange.lua``` \
@@ -44,6 +48,7 @@ https://education.github.com/git-cheat-sheet-education.pdf
 ``git diff --stat``` gives summary \
 ``git diff --check``` checks for conflics and white space corrections
 
+To undo commit: \
 https://stackoverflow.com/questions/15772134/can-i-delete-a-git-commit-but-keep-the-changes \
 ```git commit -m 'initial commit'``` \
 ```git reset --soft HEAD~1 #preserves changes``` \

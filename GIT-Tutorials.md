@@ -45,8 +45,11 @@ To compare versions: \
 ```git diff --staged``` staged changes (staged by ```git add <file>```) \
 ```git diff --cached``` same as ```--staged``` ? \
 ```git diff HEAD``` staged  and unstaged changes \
-``git diff --stat``` gives summary \
-``git diff --check``` checks for conflics and white space corrections
+```git diff --stat``` gives summary \
+```git diff --check``` checks for conflics and white space corrections \
+
+```git log -- <file>``` \
+```git show <HASH>:<file>```
 
 To undo commit: \
 https://stackoverflow.com/questions/15772134/can-i-delete-a-git-commit-but-keep-the-changes \

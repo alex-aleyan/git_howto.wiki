@@ -37,7 +37,18 @@ Tracking/Untracking files: \
 ```git clean -f``` actually clean the missing file from being tracked \
 ```git clean -fd``` remove untracked files BE CAREFUL WITH THIS!
 
-To compare versions: \
+#### To compare versions:
+  * Compare CURRENT vs STAGED (added but uncommited): \
+    ```git diff <filename>```
+  * Compare CURRENT CONTENT OF FILE (STAGED/UNSTAGED) vs LAST COMMIT, 1 COMMIT BEFORE LAST COMMIT, 2 COMMITS BEFORE LAST COMMIT: \
+    ```git diff HEAD <filename>``` <- Last Commit \
+    ```git diff HEAD~ <filename>``` or ```git diff HEAD~1 <filename>``` <- 1 before last commit \
+    ```git diff HEAD~2 <filename>``` <- 2 before last commit
+  * Compare STAGED vs LAST COMMIT: \
+    ```git diff --cached <filename>``` \
+    ```git diff --staged <filename>```
+
+
 ```vimdiff fileXchange.lua <( git show master~1:./fileXchange.lua )``` \
 ```git show master~1:./fileXchange.lua``` \
 ```git difftool master master~2 -- fileXchange.lua``` \

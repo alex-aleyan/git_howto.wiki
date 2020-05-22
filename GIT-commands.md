@@ -28,6 +28,9 @@ Getting repo information:
 
 ```git clone https://github.com/alex-aleyan/<REPO_NAME_HERE>.git```
 
+Tagging: \
+https://git-scm.com/book/en/v2/Git-Basics-Tagging
+
 Tracking/Untracking files: \
 ```git ls-files ``` \
 ```git add -A ``` \

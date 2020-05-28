@@ -15,10 +15,23 @@
 **Expand Pages on the right ->** \
 https://education.github.com/git-cheat-sheet-education.pdf
 
-**Quick Reference:** \
+**Quick Reference:**
 
 Clone all:
-```for i in $(curl "https://api.github.com/users/alex-aleyan/repos?page=1&per_page=100" | grep -e 'git_url*' |  cut -d \" -f 4 );  do echo "TEST: $i"; done```
+```
+#!/bin/bash
+
+
+user_name="alex-aleyan"
+
+all_repos=( $(curl "https://api.github.com/users/alex-aleyan/repos?page=1&per_page=100" | grep -e 'git_url*' |  cut -d \" -f 4 ) )
+
+for a_repo in ${all_repos[@]}
+do 
+    echo "git clone $a_repo";
+    git clone $a_repo
+done
+```
 
 Getting repo information:
 ```git status``` \

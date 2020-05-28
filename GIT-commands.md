@@ -17,6 +17,9 @@ https://education.github.com/git-cheat-sheet-education.pdf
 
 **Quick Reference:** \
 
+Clone all:
+```for i in $(curl "https://api.github.com/users/alex-aleyan/repos?page=1&per_page=100" | grep -e 'git_url*' |  cut -d \" -f 4 );  do echo "TEST: $i"; done```
+
 Getting repo information:
 ```git status``` \
 ```git log``` \

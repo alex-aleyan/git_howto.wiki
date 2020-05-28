@@ -17,7 +17,7 @@ https://education.github.com/git-cheat-sheet-education.pdf
 
 **Quick Reference:**
 
-Clone all:
+Clone all ([Reference](https://stackoverflow.com/questions/19576742/how-to-clone-all-repos-at-once-from-github/32833411#32833411)):
 ```
 #!/bin/bash
 

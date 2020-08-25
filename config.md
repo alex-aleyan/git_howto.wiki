@@ -50,4 +50,14 @@ git -c http.sslVerify=false clone https://github.com/alex-aleyan/<REPO>.git
         git config --global  http.proxy http://<your proxy here>:80
         git config --global https.proxy http://<your proxy here>:80
         ```
+### Prevent GIT from saving your credentials
+[source](https://stackoverflow.com/questions/37182847/how-do-i-disable-git-credential-manager-for-windows) \
+Either:
+   - avoid checking the "Git Credential Manager" checkbox during the Git for Windows installer, 
+   - (if after installation) run the Bash shell as Administrator and use git config --edit --system to remove the helper = manager line so that it is no longer registered as a credential helper.
 
+For bonus points, use git config --edit --global and insert:
+```
+[core]
+    askpass =
+```

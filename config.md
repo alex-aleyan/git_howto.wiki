@@ -54,9 +54,9 @@ git -c http.sslVerify=false clone https://github.com/alex-aleyan/<REPO>.git
 [source](https://stackoverflow.com/questions/37182847/how-do-i-disable-git-credential-manager-for-windows) \
 Either:
    - avoid checking the "Git Credential Manager" checkbox during the Git for Windows installer, 
-   - (if after installation) run the Bash shell as Administrator and use git config --edit --system (C:\Program Files\Git\etc\gitconfig) to remove the helper = manager line so that it is no longer registered as a credential helper.
+   - (if after installation) run the Bash shell as Administrator and use ```git config --edit --system``` (**C:\Program Files\Git\etc\gitconfig**) to remove the ```helper = manager``` line so that it is no longer registered as a credential helper.
 
-For bonus points, use git config --edit --global and insert:
+For bonus points, use ```git config --edit --global``` and insert:
 ```
 [core]
     askpass =

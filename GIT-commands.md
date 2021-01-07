@@ -122,3 +122,9 @@ Git hub LFS: \
     git config --global https.sslverify false
     git -c http.sslVerify=false clone https://github.com/alex-aleyan/<REPO>.git
     ```
+1. Global ~/.gitconfig file:
+```
+diff.tool=meld
+difftool.prompt=false
+difftool.meld.cmd=meld $LOCAL $REMOTE
+```

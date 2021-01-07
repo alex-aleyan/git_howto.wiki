@@ -123,11 +123,14 @@ Git hub LFS: \
     git -c http.sslVerify=false clone https://github.com/alex-aleyan/<REPO>.git
     ```
 1. Global ~/.gitconfig file:
-```
-[diff]
-    tool = meld
-[difftool]
-    prompt = false
-[difftool "meld"]
-    cmd = meld "$LOCAL" "$REMOTE"
-```
+    1. First, make sure that Meld is in the path; add ```setx path "c:\Program Files (x86)\Meld;%PATH%"``` to your windows startup file C:\Users\Alex Aleyan\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\winrc.bat
+    1. Add this configurations to your ~/.gitconfig
+    
+    ```
+    [diff]
+        tool = meld
+    [difftool]
+        prompt = false
+    [difftool "meld"]
+        cmd = meld "$LOCAL" "$REMOTE"
+    ```

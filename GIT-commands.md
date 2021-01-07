@@ -124,7 +124,10 @@ Git hub LFS: \
     ```
 1. Global ~/.gitconfig file:
 ```
-diff.tool=meld
-difftool.prompt=false
-difftool.meld.cmd=meld $LOCAL $REMOTE
+[diff]
+    tool = meld
+[difftool]
+    prompt = false
+[difftool "meld"]
+    cmd = meld "$LOCAL" "$REMOTE"
 ```

@@ -9,6 +9,8 @@
     
     ```
     git remote -v
+        origin	https://github.com/alex-aleyan/<REPO_NAME_HERE>.git (fetch)
+        origin	https://github.com/alex-aleyan/<REPO_NAME_HERE>.git (push)
     switch from http to ssh: git remote set-url origin git@github.com:alex-aleyan/xilinx.git
     git remote -v
     ```

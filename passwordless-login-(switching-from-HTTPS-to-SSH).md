@@ -7,11 +7,11 @@
 1. Test ssh passwordless login:```ssh -T git@github.com```
 1. Clone the repo over ssh:```git clone ssh://git@github.com/alex-aleyan/xilinx.git```
 1. To switch the local repo from https to ssh to pull and push updates:
-    
-    ```
-    git remote -v
-        origin	https://github.com/alex-aleyan/<REPO_NAME_HERE>.git (fetch)
-        origin	https://github.com/alex-aleyan/<REPO_NAME_HERE>.git (push)
-    switch from http to ssh: git remote set-url origin git@github.com:alex-aleyan/xilinx.git
-    git remote -v
-    ```
+    1. Display configured url:
+        ```
+        git remote -v
+            origin	https://github.com/alex-aleyan/<REPO_NAME_HERE>.git (fetch)
+            origin	https://github.com/alex-aleyan/<REPO_NAME_HERE>.git (push)
+        ```
+    1. switch from http to ssh: ```git remote set-url origin git@github.com:alex-aleyan/xilinx.git```
+    1. check if the url was updated:```git remote -v ```

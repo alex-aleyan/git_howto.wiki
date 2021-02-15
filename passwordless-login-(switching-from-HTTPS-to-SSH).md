@@ -1,5 +1,5 @@
 1. generate key:```ssh-keygen -t ed25519 -C "your_email@example.com"```
-1. Launch ssh agent: ```eval `ssh-agent -s```
+1. Launch ssh agent: ``` eval `ssh-agent -s` ```
 1. Copy content of generated github.pub to github account: 
     1. go to **https://github.com/settings/keys**.
     1. click **New SSH Key**.

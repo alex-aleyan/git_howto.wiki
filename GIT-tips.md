@@ -62,3 +62,4 @@
     git push origin <branch name>
     git push
     ```
+### Cherry-pick command:

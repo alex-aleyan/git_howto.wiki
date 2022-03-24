@@ -99,6 +99,29 @@
     git status
     ```
 ### Comparing Branches:
+- 
+    ```
+    git diff <branch1>..<branch2>
+    git diff master..feature
+    ```
+- Using three dots compares the top of the right branch (the HEAD) with the common ancestor of the two branches:
+    ```
+    git diff feature1..feature2
+    ```
+- Compare commits between two branches
+    ```
+    git log feature1..feature2
+    git log --oneline --graph --decorate --abbrev-commit feature1..feature2
+    ```
+- Compare specific file between two branches
+    ```
+    git diff feature1..feature2-- <file>
+    git diff feature1...feature2-- <file>
+    ```
+- Sourcetree Git GUI
+    ```
+    
+    ```
 ### Resetting to HEAD:
 ### Stash:
 ### Removing Files:

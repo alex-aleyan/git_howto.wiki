@@ -1,0 +1,64 @@
+### Overview:
+#### Cloning:
+    ```
+    git clone <link>
+    cd <git repo>
+    git checkout <branch name>
+    ```
+#### Commonly used commands:
+- Info:
+    - show state of your clone:
+        ```
+        git status
+        ```
+    - show git history:
+        ```
+        git log
+        git log --graph --decorate --pretty=oneline --abbrev-commit
+        ```
+    - Show commit history by author name:
+        ```
+        git log --pretty=format:"%cn %h %ci" --name-only --no-merges --author=<name>
+        ```
+    - Listing of changed files:
+        ```
+        git diff --name-only <SHA, tag start> <SHA, tag end>
+        ```
+    - To add output from above to a tarfile:
+        ```
+        cat <list of files with full paths> | xargs tar cvpf <tarfile>
+        ```
+- Branching:
+    -  Show available branches
+        ```
+        git branch
+        git branch -a
+        ```
+    -  Fetch remote branch updates
+        ```
+        git fetch
+        git fetch origin <branch name>
+        ```
+    -  Pull and merge updates from server into current branch
+        ```
+        git pull
+        git pull origin <branch name>
+        ```
+- stage the files:
+    ```
+    git add <file name>
+    git add .
+    ```
+- discard changes in working directory (before committed)
+    ```
+    git checkout -- file 
+    ```
+- committing changes 
+    ```
+    git commit -m "<YOU MESSAGE HERE>"
+    ```
+- Push commit to the server
+    ```
+    git push origin <branch name>
+    git push
+    ```

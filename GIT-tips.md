@@ -1,4 +1,5 @@
 ### Content:
+- [common commands](https://github.com/alex-aleyan/git_howto/wiki/GIT-tips#commonly-used-commands)
 - [git cherry-pick](https://github.com/alex-aleyan/git_howto/wiki/GIT-tips#cherry-pick-command)
 
 ### Overview:

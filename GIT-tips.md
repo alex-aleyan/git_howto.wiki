@@ -67,3 +67,34 @@
     git push
     ```
 ### Cherry-pick command:
+- 
+    ```
+    git log --oneline
+    git log --oneline <branch name>
+    git log --oneline master
+    git cherry-pick <hash>
+    ```
+- cherry pick a particular branch
+    ```
+    git checkout feature
+    it log --oneline feature
+    git cherry-pick <hash>
+    ```
+- To cherry pick a range of commits via hash
+    ```
+    git checkout <branch>
+    git log --oneline feature
+    git cherry-pick <older commit hash>^..<newer commit hash>
+    ```
+- 
+    ```
+    
+    ```
+- 
+    ```
+    
+    ```
+- 
+    ```
+    
+    ```

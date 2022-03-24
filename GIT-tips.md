@@ -98,3 +98,10 @@
     ```
     git status
     ```
+### Comparing Branches:
+### Resetting to HEAD:
+### Stash:
+### Removing Files:
+### Hard/Soft/Mixed Resets:
+### Rebasing:
+### Unstaged files:

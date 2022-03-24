@@ -86,15 +86,15 @@
     git log --oneline feature
     git cherry-pick <older commit hash>^..<newer commit hash>
     ```
-- 
+- Use **-x** option to inherit the original commit reference:
     ```
-    
+    git cherry-pick -x <hash>
     ```
-- 
+- Use **-e** option to change the commit message when cherry-picking
     ```
-    
+    git cherry-pick -e <hash>
     ```
-- 
+- If conflicts occure, use status command to read the message
     ```
-    
+    git status
     ```

@@ -34,7 +34,7 @@ do
 done
 ```
 
-Getting repo information:
+#### Getting repo information:
 ```git status``` \
 ```git log``` \
 ```git log --stat``` \
@@ -45,10 +45,10 @@ Getting repo information:
 
 ```git clone https://github.com/alex-aleyan/<REPO_NAME_HERE>.git```
 
-Tagging: \
+#### Tagging: \
 https://git-scm.com/book/en/v2/Git-Basics-Tagging
 
-Tracking/Untracking files: \
+#### Tracking/Untracking files: \
 ```git ls-files ``` \
 ```git add -A ``` \
 ```git rm --cached <filename|wildcard>``` \
@@ -82,7 +82,7 @@ Tracking/Untracking files: \
 ```git log -- <file>``` \
 ```git show <HASH>:<file>```
 
-To undo commit: \
+#### To undo commit: \
 https://stackoverflow.com/questions/15772134/can-i-delete-a-git-commit-but-keep-the-changes \
 ```git commit -m 'initial commit'``` \
 ```git reset --soft HEAD~1 #preserves changes``` \
@@ -95,19 +95,19 @@ https://stackoverflow.com/questions/15772134/can-i-delete-a-git-commit-but-keep-
 ```git push --set-upstream https://github.com/alex-aleyan/<REPO_NAME_HERE>.git``` \
 ```git pull https://github.com/alex-aleyan/REPO_NAME_HERE>.git```
 
-To remove last N number of commits and push the updates upstream to the github: \
+#### To remove last N number of commits and push the updates upstream to the github: \
 ```git reset –hard HEAD~``` \
 ```git reset –hard HEAD~3``` \
 ```git push <link to the github repo> +master```
 
-Git hub LFS: \
+#### Git hub LFS: \
 ```git lfs install``` \
 ```git lfs track "*.pdf"``` \
 ```cat '*.pdf filter=lfs diff=lfs merge=lfs -text' >> .gitattributes``` \
 ```git add .gitattributes``` \
 ```git lfs ls-files```
 
-**Peer's certificate issue work around:**
+#### **Peer's certificate issue work around:**
 1. Useful links:
     1. [setting up proxy](https://gist.github.com/evantoli/f8c23a37eb3558ab8765)
     1. [403 error (use \<username\>github.com/\<username\>/\<reponame\>.git)](https://www.a2hosting.com/kb/developer-corner/version-control-systems1/403-forbidden-error-message-when-you-try-to-push-to-a-github-repository)

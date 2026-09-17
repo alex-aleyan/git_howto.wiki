@@ -1,4 +1,4 @@
-A Git submodule allows you to keep one Git repository as a subdirectory inside another Git repository. This is ideal for managing shared libraries, microservice dependencies, or core engines while keeping their commit histories completely separate.[1](https://www.w3schools.com/git/git_submodules.asp). 
+A Git submodule allows you to keep one Git repository as a subdirectory inside another Git repository. This is ideal for managing shared libraries, microservice dependencies, or core engines while keeping their commit histories completely separate.[w3schools](https://www.w3schools.com/git/git_submodules.asp). 
 
 1. Adding a New Submodule. To embed an external repository into your project, run the ```git submodule add``` command from your main repository's root folder:
     ```
@@ -12,13 +12,13 @@ A Git submodule allows you to keep one Git repository as a subdirectory inside a
     git add .gitmodules path/to/folder
     git commit -m "Add external library as submodule"
     ```
-1. Cloning a Project That Already Has Submodules. If you use a standard ```git clone``` on a project with submodules, the submodule directories will appear completely empty. You have two options to download the code ([2](https://www.youtube.com/watch?v=vix3qbmGAfs&t=5):
+1. Cloning a Project That Already Has Submodules. If you use a standard ```git clone``` on a project with submodules, the submodule directories will appear completely empty. You have two options to download the code ([youtube](https://www.youtube.com/watch?v=vix3qbmGAfs&t=5):
     - Option A: Clone Everything at Once (Recommended)Use the --recurse-submodules flag during cloning to pull the main repo and all sub-repositories automatically:
     ```
     bash
     git clone --recurse-submodules https://github.com
     ```
-    - Option B: Fix Empty Folders After CloningIf you already cloned the project using the standard command, initialize and fetch the content manually [3](https://www.youtube.com/watch?v=De8Bc1VxcGQ&t=393):
+    - Option B: Fix Empty Folders After CloningIf you already cloned the project using the standard command, initialize and fetch the content manually [youtube](https://www.youtube.com/watch?v=De8Bc1VxcGQ&t=393):
     ```
     bash
     git submodule update --init --recursive
@@ -29,7 +29,7 @@ A Git submodule allows you to keep one Git repository as a subdirectory inside a
     bash
     git submodule update --remote --merge
     ```
-    - Update the Main Repository Pointer. Once your local submodule updates, you must commit the new pointer so your team stays in sync[4](https://www.youtube.com/watch?v=vix3qbmGAfs&t=5):
+    - Update the Main Repository Pointer. Once your local submodule updates, you must commit the new pointer so your team stays in sync[youtube](https://www.youtube.com/watch?v=vix3qbmGAfs&t=5):
     ```
     bash
     git add path/to/folder
